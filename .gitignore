@@ -1,0 +1,13 @@
+# Local browser profiles and download output used by integration tests
+tests/.edge-profile/
+tests/.edge-downloads/
+
+# Operating-system and editor metadata
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Local dependencies and logs
+node_modules/
+*.log
